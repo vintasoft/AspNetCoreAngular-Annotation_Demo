@@ -547,10 +547,10 @@ export class AnnotationDemoComponent {
     // get document viewer
     let documentViewer = annotationCommentListPanel.get_RootControl();
 
-    // get comment
-    let comment = eventArgs.comment;
     // get dialog
     let dialog = eventArgs.dialog;
+    // get comment
+    let comment = dialog.get_Comment();
 
     // if comment user name and current user name are different
     if (comment.get_UserName() != documentViewer.get_CurrentUser()) {
